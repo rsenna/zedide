@@ -1,0 +1,19 @@
+package-lock.json
+  s_007cea73468bc6::t_6f1beb7f34571e 3752-3754,8440-8442,12247-12249,15276-15278,18432-18434,20884-20886
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6a04b6d4844e4b73b5adb9ae312dbfed18958c02",
+  "prompts": {},
+  "sessions": {
+    "s_007cea73468bc6": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "ee8dc62c-bd8a-4f05-bb6b-cd9978ec6ed2",
+        "model": "unknown"
+      },
+      "human_author": "owkwo-bot <agents@owkwo.org>"
+    }
+  }
+}
